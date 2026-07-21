@@ -1,5 +1,4 @@
-import React, { useState } from "react";
-import Image from "../Assets/Himanshu.png";
+import React, { useState } from "react"
 import Project1 from "../Assets/Project-1.png";
 import Project2 from "../Assets/Project-2.webp";
 import Project3 from "../Assets/Project-3.jpg";
@@ -12,38 +11,38 @@ const Project = () => {
   const project = [
     {
       id: 1,
-      title: "E-Commerce-web-UI",
-      link: "https://www.linkedin.com/in/piyush0719/",
-      description: "A simple weather app that fetches data from an API.",
+      title: "E-Commerce web",
+      link: "https://store-web-ochre-mu.vercel.app/",
+      description: "A simple Store app that fetches data from an API.",
       image: Project1,
     },
     {
       id: 2,
-      title: "Movie-Search-Web-UI",
-      link: "http://localhost:3001/",
+      title: "Movie Search Web",
+      link: "https://movie-search-app-xi-flame.vercel.app/",
       description: "Search movies with real-time API data.",
       image: Project2,
     },
 
     {
       id: 3,
-      title: "Shoe-Brand-UI",
+      title: "Shoe Brand Page",
       link: "#",
-      description: "A simple weather app that fetches data from an API.",
+      description: " work in progess",
       image: Project3,
     },
     {
       id: 4,
-      title: "Grocerry-App-UI",
+      title: "Grocerry App UI",
       link: "https://www.behance.net/gallery/235965291/Pocket-Mart-Grocery-App",
-      description: "Search movies with real-time API data.",
+      description: "Simple grocerry app with easy UI ",
       image: Project4,
     },
     {
       id: 5,
-      title: "Coffee-Web-UI",
+      title: "Coffee Web UI",
       link: "https://www.behance.net/gallery/243696645/Bean-Brew-Coffee-web",
-      description: "Search movies with real-time API data.",
+      description: "Modern coffee web UI landing page.",
       image: Project5,
     },
   ];
@@ -74,7 +73,7 @@ const Project = () => {
               }
             `}
           >
-            {/* Background Image */}
+           
             <div
               className="absolute inset-0 bg-cover bg-center transition-all duration-500  bg-gradient-to-t from-black/90 via-black/40 to-transparent"
               style={{
@@ -84,7 +83,7 @@ const Project = () => {
                   active === index
                     ? "brightness(0.65)"
                     : "blur(4px) brightness(0.45)",
-                // transform: active === index ? "scale(1)" : "scale(1.1)",
+               
               }}
             />
 
@@ -105,7 +104,7 @@ transition-opacity duration-1100 ease-[cubic-bezier(0.22,1,0.36,1)]
       ${
         active === index
           ? "bottom-8 left-6 text-2xl md:text-3xl lg:text-4xl rotate-0"
-          : "bottom-20 left-5 text-2xl md:text-3xl lg:text-4xl -rotate-90 origin-left"
+          : "bottom-20 left-2 text-2xl md:text-xl lg:text-1xl -rotate-0  origin-left"
       }
     `}
                 >
@@ -113,7 +112,7 @@ transition-opacity duration-1100 ease-[cubic-bezier(0.22,1,0.36,1)]
                 </h2>
 
                 {active === index && (
-                  <p className="text-gray-100 text-sm leading-6">
+                  <p className="text-gray-100 text-sm leading-6 ">
                     {project.description}
                   </p>
                 )}
