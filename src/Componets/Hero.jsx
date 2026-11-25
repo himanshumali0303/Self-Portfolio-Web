@@ -90,14 +90,14 @@ const Hero = () => {
               Himanshu Mali
             </span>
             <br />
-            Frontend Developer
+          Full Stack Developer
           </h1>
 
           <p className="text-gray-500 text-base sm:text-lg mt-8 max-w-xl mx-auto lg:mx-0 leading-7 sm:leading-8">
             Learning, building and improving every day through real-world
             projects. I build responsive and user-friendly web applications
             using React, JavaScript and Tailwind CSS while continuously
-            improving my backend skills with Node.js.
+            improving my backend skills with Python/Django.
           </p>
 
           <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 sm:gap-5 mt-10">
@@ -132,7 +132,7 @@ const Hero = () => {
 
           {/* Tags */}
           <div className="absolute bottom-8 sm:bottom-12 left-0 sm:left-5 lg:left-0 bg-[#254F22] text-white px-4 sm:px-5 py-2 sm:py-3 text-sm sm:text-base rounded-full z-20">
-            Frontend Developer
+            Python Developer
           </div>
 
           <div className="absolute top-5 sm:top-12 lg:top-20 right-0 sm:right-5 lg:right-0 bg-[#F5B400] border-white border-2 px-4 sm:px-5 py-2 sm:py-3 text-sm sm:text-base rounded-full z-20">

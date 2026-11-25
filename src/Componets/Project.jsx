@@ -140,9 +140,9 @@ const Project = () => {
   const project = [
     {
       id: 1,
-      title: "E-Commerce web",
-      link: "https://store-web-ochre-mu.vercel.app/",
-      description: "A simple Store app that fetches data from an API.",
+      title: "Pahadi-Rovers",
+      link: "https://pahadi-rovers.vercel.app/home/",
+      description: "Himachal Pradesh pahadi rovers cafe.",
       image: Project1,
     },
     {

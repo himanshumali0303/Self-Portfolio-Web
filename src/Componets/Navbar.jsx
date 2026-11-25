@@ -136,7 +136,7 @@ const Navbar = () => {
 
         {/* Desktop CV */}
         <a
-          href="/Himanshu Mali CV.pdf"
+          href="/Full Stack Intern-CV.pdf"
           className="hidden md:block bg-white text-black hover:bg-[#F5B400] px-4 lg:px-6 py-2 lg:py-3 rounded-full hover:scale-105 transition text-sm lg:text-lg font-semibold"
         >
           Download CV
@@ -181,7 +181,7 @@ const Navbar = () => {
 
             <li>
               <a
-                href="/Himanshu Mali CV.pdf"
+                href="/Full Stack Intern-CV.pdf"
                 className="block w-full bg-white text-black py-3 rounded-full text-center font-semibold hover:bg-[#F5B400] transition"
               >
                 Download CV

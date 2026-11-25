@@ -157,7 +157,7 @@ const Footer = () => {
             </h2>
 
             <p className="text-gray-300 mt-2 text-sm">
-              Frontend Developer | React Developer
+              Full Stack Developer | React/Django Developer
             </p>
 
           </div>

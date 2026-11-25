@@ -159,11 +159,11 @@ const About = () => {
         </h1>
 
         <p className="text-gray-500 bg-white mt-3 text-base sm:text-xl shadow-lg rounded-2xl p-5">
-          Frontend Developer || React Developer || UI Developer
+          Full stack Developer || React Developer || Python/Django Developer
         </p>
 
         {/* Buttons */}
-        <div className="flex flex-wrap justify-center lg:justify-start gap-3 sm:gap-4 mb-8 mt-5 bg-red-50 shadow-lg rounded-2xl p-4 sm:p-5">
+        <div className="flex flex-wrap justify-center lg:justify-start gap-3 sm:gap-5 mb-8 mt-5 bg-red-50 shadow-lg rounded-2xl p-4 sm:p-5">
 
           <button
             onClick={() => setActiveTab("Education")}
@@ -244,17 +244,22 @@ const About = () => {
 
               <li>
                 <span className="font-bold">Backend:</span>{" "}
-                Node.js (Learning)
+                Python , Django , Django Rest Framework
+              </li>
+
+              <li>
+                <span className="font-bold">Databse:</span>{" "}
+                Postgresql , SQLite, SQL 
+              </li>
+
+              <li>
+                <span className="font-bold">UI/UX:</span>{" "}
+                Responsive Web Design, Figma, Adobe Illustrator
               </li>
 
               <li>
                 <span className="font-bold">Tools:</span>{" "}
-                Figma, Adobe Illustrator, Canva, AI
-              </li>
-
-              <li>
-                <span className="font-bold">Other:</span>{" "}
-                Git, Responsive Design, Problem-Solving, Teamwork
+                Git version control, GitHub , Postman , VS Code
               </li>
             </ul>
           </div>
@@ -267,12 +272,16 @@ const About = () => {
             </h2>
 
             <p className="font-semibold text-base sm:text-lg leading-7 sm:leading-8 mt-4">
-              Frontend Developer Fresher with hands-on experience building
-              responsive websites and React applications. Developed multiple
-              personal projects using modern technologies and currently
-              seeking an internship where I can contribute, learn, and grow
-              as a professional developer.
+            [ Saharan techverse - internship ] 
             </p>
+            <p>[ Frontend Developer ]  | [Haryana ( Remote ) ]
+            </p> <p>[AUG 2026 – Nov 2026]</p>
+            {/* <p> Designed and developed responsive, user-friendly interfaces for E-commerce, Travel, and Jewelry web applications using modern frontend technologies.
+Integrated backend RESTful APIs to fetch and render dynamic product and booking data; built and tested custom APIs using Django and Postman.
+Gained hands-on backend development experience with Python and Django, understanding end-to-end data flow and database connectivity.
+ Performed cross-browser testing, resolved UI/API bugs, and improved overall application performance and responsiveness.
+Managed source code using Git and GitHub, collaborating closely with backend developers to align frontend features with server-side logic.
+Explored AI models and modern development workflows to assist in faster coding, debugging, and feature implementation..</p> */}
           </div>
         )}
 
