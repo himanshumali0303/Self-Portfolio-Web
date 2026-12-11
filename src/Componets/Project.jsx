@@ -141,7 +141,7 @@ const Project = () => {
     {
       id: 1,
       title: "Pahadi-Rovers",
-      link: "https://pahadi-rovers.vercel.app/home/",
+      link: "https://pahadi-rovers.vercel.app/",
       description: "Himachal Pradesh pahadi rovers cafe.",
       image: Project1,
     },
