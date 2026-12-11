@@ -126,7 +126,7 @@ const Contact = () => {
           </h2>
 
           <p className="text-gray-600 mt-5 sm:mt-6 leading-7 sm:leading-8 max-w-xl">
-            I am currently looking for Frontend Developer internship
+            currently looking for Full Stack Developer fresher
             opportunities and real-world projects.
           </p>
 

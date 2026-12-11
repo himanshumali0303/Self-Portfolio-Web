@@ -129,7 +129,7 @@
 
 import React, { useState } from "react";
 import Project1 from "../Assets/Project-1.png";
-import Project2 from "../Assets/Project-2.webp";
+import Project2 from "../Assets/Project-2.jpg";
 import Project3 from "../Assets/Project-3.jpg";
 import Project4 from "../Assets/Project-4.jpg";
 import Project5 from "../Assets/Project-5.jpg";
@@ -147,28 +147,28 @@ const Project = () => {
     },
     {
       id: 2,
-      title: "Movie Search Web",
-      link: "https://movie-search-app-xi-flame.vercel.app/",
-      description: "Search movies with real-time API data.",
+      title: "Job-Tracker",
+      link: "https://job-tracker-three-plum.vercel.app/",
+      description: "Job tracker system",
       image: Project2,
     },
     {
       id: 3,
-      title: "Shoe Brand Page",
-      link: "#",
-      description: "Work in progress.",
+      title: "Movie-search-app",
+      link: "https://movie-search-app-xi-flame.vercel.app/",
+      description: "Search movies with real-time API data.",
       image: Project3,
     },
     {
       id: 4,
-      title: "Grocery App UI",
+      title: "Pocket-Mart",
       link: "https://www.behance.net/gallery/235965291/Pocket-Mart-Grocery-App",
       description: "Simple grocery app with easy UI.",
       image: Project4,
     },
     {
       id: 5,
-      title: "Coffee Web UI",
+      title: "Bean-Brew ",
       link: "https://www.behance.net/gallery/243696645/Bean-Brew-Coffee-web",
       description: "Modern coffee web UI landing page.",
       image: Project5,
